@@ -17,6 +17,9 @@ export default function RootLayout({
   return (
     <html lang="en" className="h-full antialiased">
       <body className="flex min-h-full flex-col">
+      <div className="flex flex-col items-center justify-center min-h-full">
+          SALSIFI
+      </div>
         <QueryProvider>{children}</QueryProvider>
       </body>
     </html>
